@@ -1,6 +1,6 @@
 | Array observation index | Dict observation key         | Value                                                                         |
 |-------------------------|------------------------------|-------------------------------------------------------------------------------|
-| 0                       | 'next_player_to_act']        | Index of the next to act player (whose observation is returned from step())   |
+| 0                       | ['info']['next_player_to_act']        | Index of the next to act player (whose observation is returned from step())   |
 | 1                       | ['info']['hand_is_over']     | Flag which signals if the hand is over (if you should record the observation) |
 | 2                       | ['info']['delayed_reward']   | Flag which signals if the reward should be added to the previous reward (in case of delayed reward from showdown)   |
 | 3                       | ['info']['valid_actions'][0] |                                                                               |
