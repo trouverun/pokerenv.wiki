@@ -1,4 +1,4 @@
-The observations can be requested in either array or dictionary (default) format, by setting 'array' or 'dict' as the obs_format parameter of a new table. 
+The observations can be requested in either array or dictionary (default) format, by setting 'array' or 'dict' as the obs_format parameter of a new table. The contents of observations are described below. 
 
 | Array observation index | Dict observation key         | Value                                                                         |
 |-------------------------|------------------------------|-------------------------------------------------------------------------------|
