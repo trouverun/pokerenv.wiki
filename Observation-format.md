@@ -1,3 +1,5 @@
+The observations can be requested in either array or dictionary (default) format, by setting 'array' or 'dict' as the obs_format parameter of a new table. 
+
 | Array observation index | Dict observation key         | Value                                                                         |
 |-------------------------|------------------------------|-------------------------------------------------------------------------------|
 | 0                       | ['info']['next_player_to_act']        | Index of the next to act player (whose observation is returned from step())   |
